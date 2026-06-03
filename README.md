@@ -17,3 +17,12 @@ Static Arabic RTL website for regional exam PDF downloads.
 4. Set source to `Deploy from a branch`.
 5. Select branch `main` and folder `/root`.
 6. Open the published GitHub Pages URL.
+
+## Ads
+
+Google AdSense code is already inserted in `index.html`.
+
+- Publisher: `ca-pub-5956849321722432`
+- Ad slot: `5913724113`
+
+The page includes one ad space above the table and one below it.
