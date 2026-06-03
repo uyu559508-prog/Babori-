@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #111111;
+  font-family: Arial, Tahoma, sans-serif;
+  font-size: 36px;
+  line-height: 1.55;
+}
+
+.page-header {
+  min-height: 250px;
+  border-bottom: 47px solid #0b66a0;
+  background: #ffffff;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 18px 18px;
+}
+
+.page-header h1 {
+  margin: 0;
+  color: #111111;
+  font-size: 36px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.page-content {
+  width: 100%;
+  padding: 155px 19px 0;
+  background: #ffffff;
+}
+
+.ad-wrap {
+  width: 100%;
+  margin: 0 auto 16px;
+}
+
+.ad-wrap-bottom {
+  margin: 18px auto 24px;
+}
+
+.adsbygoogle {
+  display: block;
+  width: 100%;
+  min-height: 90px;
+}
+
+.exam-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  direction: rtl;
+  background: #ffffff;
+}
+
+.exam-table th,
+.exam-table td {
+  border: 1px solid #d7d7d7;
+  background: #ffffff;
+  text-align: center;
+  vertical-align: middle;
+  font-weight: 400;
+}
+
+.exam-table th {
+  height: 137px;
+  padding: 16px 12px;
+  font-size: 36px;
+  line-height: 1.35;
+}
+
+.exam-table td {
+  padding: 9px 8px;
+  font-size: 36px;
+}
+
+.exam-table td.region-cell {
+  text-align: right;
+  padding-right: 28px;
+  line-height: 1.65;
+  word-break: normal;
+}
+
+.exam-table a {
+  color: #1379a7;
+  text-decoration: none;
+  font-size: 36px;
+}
+
+.missing {
+  color: #111111;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+@media (min-width: 760px) {
+  .page-header,
+  .page-content {
+    max-width: 738px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 540px) {
+  body {
+    font-size: 30px;
+  }
+
+  .page-header {
+    min-height: 212px;
+    border-bottom-width: 40px;
+  }
+
+  .page-header h1,
+  .exam-table th {
+    font-size: 31px;
+  }
+
+  .page-content {
+    padding: 110px 12px 0;
+  }
+
+  .adsbygoogle {
+    min-height: 72px;
+  }
+
+  .exam-table td,
+  .exam-table a {
+    font-size: 30px;
+  }
+
+  .exam-table td.region-cell {
+    padding-right: 16px;
+  }
+}
