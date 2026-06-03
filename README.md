@@ -10,6 +10,10 @@ Static Arabic RTL website for regional exam PDF downloads.
 - `pdfs/` - exam PDF files
 - `google4368cd22b3f9b997.html` - Google site verification file
 - `ads.txt` - Google AdSense authorized seller file
+- `sitemap.xml` - search engine sitemap
+- `robots.txt` - search engine crawler instructions
+
+The sitemap and robots files are configured for `https://examens2026.fly.dev/`.
 
 ## GitHub Pages
 
