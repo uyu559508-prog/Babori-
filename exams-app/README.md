@@ -9,6 +9,7 @@ Static Arabic RTL website for regional exam PDF downloads.
 - `app.js` - exam table data and download links
 - `pdfs/` - exam PDF files
 - `google4368cd22b3f9b997.html` - Google site verification file
+- `ads.txt` - Google AdSense authorized seller file
 
 ## GitHub Pages
 
